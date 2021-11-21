@@ -1,3 +1,3 @@
-![Test](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://https://github.com/jcook135/server-plus-sk0-005/blob/main/test.txt)
+![Test](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://https://rawgithub.com/jcook135/server-plus-sk0-005/blob/main/test.txt)
 
 ![uncached image](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt)
