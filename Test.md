@@ -1,1 +1,1 @@
-![Test](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/jcook135/server-plus-sk0-005/main/test.txt)
+![Test](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/jcook135/server-plus-sk0-005/main/test.txt?cache=no)
